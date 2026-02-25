@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>To Do App</title>
+</head>
+<style>
+
+    body {
+        font-family: Arial, sans-serif;
+        text-align: center;
+        padding-top: 40px;
+        background-color: orange;
+    }
+
+    h2 {
+        text-align: center;
+    }
+
+    .active {
+        background-color: green;
+        justify-content: space-between;
+        align-items: center;
+        padding: 8px;
+        border-radius: 8px;
+        margin: 5px auto;
+        cursor: pointer;
+        width: 250px;
+    }
+
+    .active:hover {
+        background-color: red;
+    }
+    
+    .BN {
+        padding: 1px 10px;
+        background-color: blueviolet;
+        color: white;
+        cursor: pointer;
+        border-radius: 5px;
+   }
+
+   .BN:hover {
+        background-color: blue;
+    }
+
+</style>
+<body> 
+   <h2>My To Do List</h2>
+   <input type="text">
+   <button class="BN">Add</button>
+   <ol></ol>
+   <script src="./todo.js"></script>
+</body>
+</html>
+
+
